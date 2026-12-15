@@ -1,0 +1,82 @@
+[
+ {
+  "policy": "Discounted UCB",
+  "params": {
+   "gamma": 0.95,
+   "xi": 1e-06
+  },
+  "regret_ms_tuning": 4.118463039398193
+ },
+ {
+  "policy": "Discounted UCB",
+  "params": {
+   "gamma": 0.95,
+   "xi": 1e-05
+  },
+  "regret_ms_tuning": 5.237501780192058
+ },
+ {
+  "policy": "Discounted UCB",
+  "params": {
+   "gamma": 0.98,
+   "xi": 1e-06
+  },
+  "regret_ms_tuning": 3.158141533533732
+ },
+ {
+  "policy": "Discounted UCB",
+  "params": {
+   "gamma": 0.98,
+   "xi": 1e-05
+  },
+  "regret_ms_tuning": 3.263131936391195
+ },
+ {
+  "policy": "Discounted UCB",
+  "params": {
+   "gamma": 0.99,
+   "xi": 1e-06
+  },
+  "regret_ms_tuning": 3.7487544218699136
+ },
+ {
+  "policy": "Discounted TS",
+  "params": {
+   "gamma": 0.95,
+   "sd0": 0.1
+  },
+  "regret_ms_tuning": 6.139710426330566
+ },
+ {
+  "policy": "Discounted TS",
+  "params": {
+   "gamma": 0.95,
+   "sd0": 0.3
+  },
+  "regret_ms_tuning": 6.512086391448975
+ },
+ {
+  "policy": "Discounted TS",
+  "params": {
+   "gamma": 0.98,
+   "sd0": 0.1
+  },
+  "regret_ms_tuning": 5.095511754353841
+ },
+ {
+  "policy": "Discounted TS",
+  "params": {
+   "gamma": 0.98,
+   "sd0": 0.3
+  },
+  "regret_ms_tuning": 5.313275337219238
+ },
+ {
+  "policy": "Discounted TS",
+  "params": {
+   "gamma": 0.99,
+   "sd0": 0.1
+  },
+  "regret_ms_tuning": 4.676794370015462
+ }
+]
