@@ -16,6 +16,11 @@ One model-based variant is added. **Factored TS** assumes a path's latency is th
 - On a held-out world, half the incidents hit only some regions, which breaks its sharing assumption. It is still **1.6× lower** (2.48 vs 3.91 ms), winning on 9 of 10 seeds.
 - Most of the gain is in the least busy regions, where per-region learners see too few samples to notice an incident.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Sharing what each region learns cuts the added delay. UCB1 7.11 ms; EWMA + probes 5.34 ms; discounted TS 4.40 ms; sliding-window UCB 4.28 ms; discounted UCB 3.91 ms; factored TS (this repo) 2.48 ms">
+</picture>
+
 ## Method
 
 **Simulator** ([`src/env.py`](src/env.py)). 12 client regions and 6 routes, 200,000 requests per run, with region traffic in Zipf proportions. The mean latency of route k from region r at request t is
