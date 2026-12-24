@@ -1,5 +1,7 @@
 # Picking the fastest path to an origin with non-stationary bandits
 
+[![tests](https://github.com/solomonriaz/bandit-origin-routing/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/bandit-origin-routing/actions/workflows/tests.yml)
+
 A CDN that can reach an origin over several paths (transit providers, tunnels) has to keep choosing one for every request, from every client region. Each path's latency drifts through the day and jumps during incidents. The router only learns the latency of the path it actually picks.
 
 That is a non-stationary contextual bandit. The question here is how close the standard answers get to an oracle that always knows the currently fastest path. The answers tested:
